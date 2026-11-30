@@ -7,6 +7,10 @@
    Entries may not always be in chronological/commit order.
    See license at the end of file. */
 
+2026-11-30 23:52 UTC+0200 Aleksander Czajczynski (hb fki.pl)
+  * .github/workflows/windows-ci.yml
+    * use archived mirror of MINGW32 now deprecated by MSYS2
+
 2026-11-22 20:18 UTC+0100 Aleksander Czajczynski (hb fki.pl)
   * include/hbdefs.h
     * attempt to fix 64-bit negative overflows
